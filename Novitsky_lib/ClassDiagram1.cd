@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="NovitskyPartnersLib.Models.PartnerType">
+    <Position X="9.25" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAAQAAAAAAAEAAAAAAAAAAAA=</HashCode>
+      <FileName>PartnerModels.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="NovitskyPartnersLib.Models.ProductType">
+    <Position X="11" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAQ=</HashCode>
+      <FileName>PartnerModels.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="NovitskyPartnersLib.Models.Product">
+    <Position X="11" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACEAAQAQAgAAAAAAAABAQAEAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>PartnerModels.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="NovitskyPartnersLib.Models.Partner">
+    <Position X="7.5" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAQCAAAAAAACAABARAAAAAAAEGAAAAIAAAAgA=</HashCode>
+      <FileName>PartnerModels.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="NovitskyPartnersLib.Models.Sale">
+    <Position X="9.25" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAACAAAAAAAEAAAAACAAAAAAAAAAQAAAAAAAgAEAAAg=</HashCode>
+      <FileName>PartnerModels.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="NovitskyPartnersLib.Data.PartnersDbContext">
+    <Position X="5.75" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAQQQAAAAAAAAAABAAAEAAAAAEAAAAAAAAAAAQ=</HashCode>
+      <FileName>PartnersDbContext.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="NovitskyPartnersLib.Services.PartnerService">
+    <Position X="4" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAABAAAACAABAAAAAgIAAAAAAGAAAAAAAQABCAAAAA=</HashCode>
+      <FileName>PartnerService.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
